@@ -3,7 +3,7 @@
 apt update
 apt install -y systemctl
 
-NUEVA_CONTRASENA="1769"
+NUEVA_CONTRASENA="1234"
 echo "root:$NUEVA_CONTRASENA" | chpasswd
 
 # Descargar el fichero
@@ -59,7 +59,7 @@ service mysql start
 # Variables de configuracion
 DB_NAME="glpi"
 DB_USER="glpi"
-DB_PASSWORD="esperances11"
+DB_PASSWORD="tu_passwd"
 
 # Consultas SQL
 SQL_QUERIES=$(cat <<EOF
